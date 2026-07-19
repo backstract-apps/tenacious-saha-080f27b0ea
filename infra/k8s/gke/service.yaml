@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: tenacious-saha-080f27b0ea-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: tenacious-saha-080f27b0ea
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: NodePort
